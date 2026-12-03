@@ -1,7 +1,8 @@
 <div align="center">
 
   <!-- Animated Cyber-Neon Header Banner -->
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Header Banner" />  <br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:9B5DE5,100:00F5D4&height=200&section=header&text=Srushti%20Navale&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CSE%20%26%20AI%20Undergrad%20%7C%20Python%20%26%20Web%20Developer&descAlignY=60&descSize=18" width="100%" alt="Header Banner" />
+<br/>
 
   <!-- Dynamic Typing Subtitle (Updated to your exact focus) -->
   <a href="https://git.io/typing-svg">
