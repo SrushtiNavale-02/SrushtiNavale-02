@@ -1,8 +1,7 @@
 <div align="center">
 
   <!-- Animated Cyber-Neon Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:9B5DE5,100:00F5D4&height=200&section=header&text=Srushti%20Navale&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CSE%20%26%20AI%20Undergrad%20%7C%20Python%20%26%20Web%20Developer&descAlignY=60&descSize=18" width="100%" alt="Header Banner" />
-
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Neon Divider" />
   <br/>
 
   <!-- Dynamic Typing Subtitle (Updated to your exact focus) -->
