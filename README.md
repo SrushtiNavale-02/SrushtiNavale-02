@@ -1,8 +1,7 @@
 <div align="center">
 
   <!-- Animated Cyber-Neon Header Banner -->
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Neon Divider" />
-  <br/>
+<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Header Banner" />  <br/>
 
   <!-- Dynamic Typing Subtitle (Updated to your exact focus) -->
   <a href="https://git.io/typing-svg">
