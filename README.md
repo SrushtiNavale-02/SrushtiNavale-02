@@ -63,7 +63,7 @@ I believe there's always something new to explore — and I'm here for the proce
 
 ### Tools & Environment
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
 
 </div>
 
@@ -124,9 +124,6 @@ An interactive number-guessing game combining basic programming logic with a cus
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SrushtiNavale-02&show_icons=true&hide_border=true&bg_color=0D0618&title_color=C4B5FD&icon_color=22D3EE&text_color=E9D5FF&ring_color=8B5CF6" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SrushtiNavale-02&layout=compact&hide_border=true&bg_color=0D0618&title_color=C4B5FD&text_color=E9D5FF" />
 
 <br/><br/>
 
