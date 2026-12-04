@@ -94,7 +94,7 @@ A small interactive project exploring DOM manipulation and event handling throug
 
 **Tech Stack:** HTML · CSS · JavaScript
 
-[![Repository](https://img.shields.io/badge/VIEW%20PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](YOUR_CAT_PROJECT_REPO)
+[![Repository](https://img.shields.io/badge/VIEW%20PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SrushtiNavale-02/js-cat-toggle-project)
 
 <br/>
 
@@ -104,7 +104,7 @@ A minimal counter application with a neon-inspired interface, built to explore J
 
 **Tech Stack:** HTML · CSS · JavaScript
 
-[![Repository](https://img.shields.io/badge/VIEW%20PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](YOUR_NEON_COUNTER_REPO)
+[![Repository](https://img.shields.io/badge/VIEW%20PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SrushtiNavale-02/Neon-Counter)
 
 <br/>
 
@@ -114,7 +114,7 @@ An interactive number-guessing game combining basic programming logic with a cus
 
 **Tech Stack:** HTML · CSS · JavaScript
 
-[![Repository](https://img.shields.io/badge/VIEW%20PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](YOUR_GUESSING_GAME_REPO)
+[![Repository](https://img.shields.io/badge/VIEW%20PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SrushtiNavale-02/Number-Guessing-Game)
 
 </div>
 
